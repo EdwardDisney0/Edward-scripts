@@ -594,6 +594,21 @@
       "telegram": "https://t.me/edward_scripts/214"
     },
     {
+  "name": "Tree Leaves By Edward",
+  "file": "Tree Leaves By Edward.luac",
+  "description": "Скрипт позволяет отключать и возвращать листву деревьев прямо в игровом клиенте. Улучшает обзор и видимость, может повысить FPS. Особенно полезен для ловцов имущества.",
+  "author": "Edward",
+  "version": "1.0",
+  "install_type": "lua",
+  "telegram": "https://t.me/edward_scripts",
+  "status": "2",
+  "delete": false,
+  "info": "Активация: /tree",
+  "hashtags": [],
+  "image": "",
+  "old_file": ""
+},
+  {
     "name": "Enchant Master(Мастер заточки)",
     "file": "Enchant Master.luac",
     "description": "Автоматическая заточка до заданного уровня с поддержкой до 5 предметов, индивидуальными настройками и историей попыток",
