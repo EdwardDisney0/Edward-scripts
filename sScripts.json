@@ -601,12 +601,10 @@
   "version": "1.0",
   "install_type": "lua",
   "telegram": "https://t.me/edward_scripts",
-  "status": "2",
+  "status": "0",
   "delete": false,
   "info": "Активация: /tree",
-  "hashtags": [],
-  "image": "",
-  "old_file": ""
+
 },
   {
     "name": "Enchant Master(Мастер заточки)",
